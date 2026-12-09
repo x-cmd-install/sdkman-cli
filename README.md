@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,894 · **Forks**: 646 · **Open issues**: 993 · **Contributors**: 96
+- **Stars**: 6,897 · **Forks**: 646 · **Open issues**: 993 · **Contributors**: 96
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 2 | 0 | 1 | 0 | 6 |
-| last60d | 2026-10-09 | 2 | 3 | 0 | 7 | 2 | 8 |
-| 90d | 2026-09-09 | 4 | 4 | 0 | 18 | 2 | 9 |
-| last180d | 2026-06-11 | 4 | 12 | 0 | 24 | 2 | 19 |
-| 360d | 2025-12-13 | 12 | 37 | 0 | 42 | 2 | 69 |
-| last720d | 2024-12-18 | 14 | 39 | 1 | 70 | 5 | 82 |
+| 30d | 2026-11-09 | 1 | 2 | 0 | 1 | 0 | 6 |
+| last60d | 2026-10-10 | 2 | 3 | 0 | 7 | 2 | 8 |
+| 90d | 2026-09-10 | 4 | 3 | 0 | 17 | 2 | 9 |
+| last180d | 2026-06-12 | 4 | 12 | 0 | 24 | 2 | 19 |
+| 360d | 2025-12-14 | 12 | 37 | 0 | 42 | 2 | 69 |
+| last720d | 2024-12-19 | 14 | 39 | 1 | 70 | 5 | 78 |
 
 ## Release assets
 
@@ -71,6 +71,10 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [checksums_sha256.txt](https://github.com/sdkman/sdkman-cli/releases/download/5.24.0/checksums_sha256.txt) | 88 B | `other` |
 | [sdkman-cli-5.24.0.zip](https://github.com/sdkman/sdkman-cli/releases/download/5.24.0/sdkman-cli-5.24.0.zip) | 27.4 KiB | `other` |
+
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/sdkman-cli). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -81,4 +85,4 @@ Install metadata for sdkman-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:23:59Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:23:35Z._
