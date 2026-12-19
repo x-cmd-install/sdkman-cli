@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,899 · **Forks**: 645 · **Open issues**: 994 · **Contributors**: 96
+- **Stars**: 6,901 · **Forks**: 645 · **Open issues**: 994 · **Contributors**: 96
 
 ## Totals (cumulative)
 
@@ -58,22 +58,18 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 5 | 2 | 2 | 0 | 20 |
-| last60d | 2026-10-19 | 3 | 6 | 2 | 7 | 2 | 22 |
-| 90d | 2026-09-19 | 5 | 6 | 2 | 18 | 2 | 23 |
-| last180d | 2026-06-21 | 5 | 14 | 2 | 25 | 2 | 33 |
-| 360d | 2025-12-23 | 13 | 40 | 2 | 43 | 2 | 82 |
-| last720d | 2024-12-28 | 15 | 42 | 3 | 71 | 5 | 90 |
+| 30d | 2026-11-19 | 2 | 5 | 2 | 2 | 0 | 20 |
+| last60d | 2026-10-20 | 3 | 6 | 2 | 6 | 2 | 22 |
+| 90d | 2026-09-20 | 4 | 6 | 2 | 18 | 2 | 23 |
+| last180d | 2026-06-22 | 5 | 14 | 2 | 25 | 2 | 33 |
+| 360d | 2025-12-24 | 13 | 40 | 2 | 43 | 2 | 82 |
+| last720d | 2024-12-29 | 15 | 42 | 3 | 71 | 5 | 90 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [sdkman-cli-5.24.1.zip](https://github.com/sdkman/sdkman-cli/releases/download/5.24.1/sdkman-cli-5.24.1.zip) | 27.4 KiB | `other` |
-
-## Distribution status
-
-Reported by **2** distros on [repology.org](https://repology.org/project/sdkman-cli). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -84,4 +80,4 @@ Install metadata for sdkman-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:19:20Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:16:34Z._
