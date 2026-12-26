@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 7 | 0 | 2 | 0 | 22 |
-| last60d | 2026-10-26 | 2 | 7 | 0 | 4 | 2 | 22 |
-| 90d | 2026-09-26 | 4 | 8 | 0 | 15 | 2 | 24 |
-| last180d | 2026-06-28 | 5 | 13 | 0 | 25 | 2 | 30 |
-| 360d | 2025-12-30 | 13 | 42 | 0 | 41 | 2 | 84 |
-| last720d | 2025-01-04 | 15 | 44 | 1 | 71 | 5 | 92 |
+| 30d | 2026-11-26 | 2 | 7 | 0 | 2 | 0 | 22 |
+| last60d | 2026-10-27 | 2 | 7 | 0 | 4 | 2 | 22 |
+| 90d | 2026-09-27 | 4 | 8 | 0 | 14 | 2 | 24 |
+| last180d | 2026-06-29 | 5 | 13 | 0 | 25 | 2 | 30 |
+| 360d | 2025-12-31 | 13 | 42 | 0 | 41 | 2 | 84 |
+| last720d | 2025-01-05 | 15 | 44 | 1 | 71 | 5 | 92 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for sdkman-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:28:29Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:00:57Z._
