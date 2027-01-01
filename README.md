@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,906 · **Forks**: 646 · **Open issues**: 994 · **Contributors**: 96
+- **Stars**: 6,907 · **Forks**: 646 · **Open issues**: 995 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 261 · **Open PRs**: 20 · **Closed issues**: 919 · **Open issues**: 75 · **Commits**: 1748
+- **Releases**: 48 · **Merged PRs**: 261 · **Open PRs**: 20 · **Closed issues**: 920 · **Open issues**: 75 · **Commits**: 1748
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 7 | 0 | 2 | 0 | 22 |
-| last60d | 2026-11-01 | 2 | 7 | 0 | 3 | 0 | 22 |
-| 90d | 2026-10-02 | 4 | 8 | 0 | 12 | 2 | 24 |
-| last180d | 2026-07-04 | 5 | 13 | 0 | 25 | 2 | 30 |
-| 360d | 2026-01-05 | 13 | 42 | 0 | 41 | 2 | 77 |
-| last720d | 2025-01-10 | 15 | 44 | 1 | 71 | 5 | 92 |
+| 30d | 2026-12-02 | 2 | 7 | 0 | 3 | 0 | 22 |
+| last60d | 2026-11-02 | 2 | 7 | 0 | 4 | 0 | 22 |
+| 90d | 2026-10-03 | 4 | 8 | 0 | 13 | 2 | 24 |
+| last180d | 2026-07-05 | 5 | 13 | 0 | 26 | 2 | 30 |
+| 360d | 2026-01-06 | 13 | 42 | 0 | 42 | 2 | 77 |
+| last720d | 2025-01-11 | 15 | 44 | 1 | 72 | 5 | 92 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for sdkman-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:37:18Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:55:08Z._
