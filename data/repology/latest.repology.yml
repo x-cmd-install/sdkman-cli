@@ -1,3 +1,15 @@
+- repo: aur
+  srcname: sdkman-bin
+  binname: sdkman-bin
+  visiblename: sdkman-bin
+  version: 5.24.1
+  origversion: 5.24.1-1
+  status: newest
+  summary: The Software Development Kit Manager Command Line Interface
+  maintainers:
+    - rintim@aur
+  licenses:
+    - Apache-2.0
 - repo: chromebrew
   srcname: sdkman
   visiblename: sdkman
@@ -7,13 +19,13 @@
   summary: Software Development Kit Manager – your reliable companion for effortlessly managing multiple Software Development Kits.
   licenses:
     - Apache-2.0
-- repo: aur
+- repo: vaur
   srcname: sdkman-bin
   binname: sdkman-bin
   visiblename: sdkman-bin
   version: 5.23.2
   origversion: 5.23.2-1
-  status: newest
+  status: outdated
   summary: The Software Development Kit Manager Command Line Interface
   maintainers:
     - rintim@aur

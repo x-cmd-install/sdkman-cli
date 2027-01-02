@@ -2,102 +2,102 @@ about:
   description: "The SDKMAN! Command Line Interface"
   license: Apache-2.0
   homepage: https://sdkman.io
-  head: 6446bf9
+  head: 17059e5
   archived: false
-  latestVersion: "5.24.1"
-  latestRelease: "5.24.1"
+  latestVersion: "5.24.2"
+  latestRelease: "5.24.2"
   latestPrerelease: "latest"
-  collectedAt: 2027-01-01T07:54:47Z
+  collectedAt: 2027-01-02T07:28:25Z
 timeline:
   created: 2012-08-27
-  lastCommit: 2026-12-23
-  lastVersion: 2026-12-16
-  lastRelease: 2026-12-16
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
   lastPrerelease: 2026-12-06
 popularity:
   star: 6907
   watcher: 113
   fork: 646
-  release: 48
+  release: 49
   contributor: 96
-  pullRequest: 401
+  pullRequest: 402
   issue: 995
 language:
-  Shell: 63995
+  Groovy: 75620
+  Shell: 66570
   Gherkin: 63225
-  Groovy: 57341
   Dockerfile: 175
   Go Template: 61
-totalBytes: 184797
+totalBytes: 205651
 recent:
   last30d:
-    since: 2026-12-02
-    release: 2
+    since: 2026-12-03
+    release: 3
     mergedPR: 7
-    openPR: 0
+    openPR: 1
     closedIssue: 3
     openIssue: 0
-    commit: 22
+    commit: 46
   last60d:
-    since: 2026-11-02
-    release: 2
+    since: 2026-11-03
+    release: 3
     mergedPR: 7
-    openPR: 0
-    closedIssue: 4
+    openPR: 1
+    closedIssue: 3
     openIssue: 0
-    commit: 22
+    commit: 46
   last90d:
-    since: 2026-10-03
-    release: 4
+    since: 2026-10-04
+    release: 5
     mergedPR: 8
-    openPR: 0
+    openPR: 1
     closedIssue: 13
     openIssue: 2
-    commit: 24
+    commit: 48
   last180d:
-    since: 2026-07-05
-    release: 5
+    since: 2026-07-06
+    release: 6
     mergedPR: 13
-    openPR: 0
+    openPR: 1
     closedIssue: 26
     openIssue: 2
-    commit: 30
+    commit: 54
   last360d:
-    since: 2026-01-06
-    release: 13
+    since: 2026-01-07
+    release: 14
     mergedPR: 42
-    openPR: 0
+    openPR: 1
     closedIssue: 42
     openIssue: 2
-    commit: 77
+    commit: 101
   last720d:
-    since: 2025-01-11
-    release: 15
+    since: 2025-01-12
+    release: 16
     mergedPR: 44
-    openPR: 1
+    openPR: 2
     closedIssue: 72
     openIssue: 5
-    commit: 92
+    commit: 116
 total:
-  release: 48
+  release: 49
   mergedPR: 261
-  openPR: 20
+  openPR: 21
   closedIssue: 920
   openIssue: 75
-  commit: 1748
+  commit: 1772
 ---
 path: /home/runner/.x-repo/github.com/sdkman/sdkman-cli
-collectedAt: 2027-01-01T07:54:48Z
+collectedAt: 2027-01-02T07:28:26Z
 loc:
   Groovy:
-    code: 1962
-    comments: 42
-    blanks: 472
-    files: 33
+    code: 2511
+    comments: 43
+    blanks: 631
+    files: 38
   Sh:
-    code: 1412
+    code: 1490
     comments: 457
-    blanks: 338
+    blanks: 360
     files: 27
   Gherkin:
     code: 1214
@@ -125,10 +125,10 @@ loc:
     blanks: 9
     files: 1
 total:
-  code: 4603
-  comments: 807
-  blanks: 1164
-  files: 93
+  code: 5230
+  comments: 808
+  blanks: 1345
+  files: 98
 ---
 date: "2026-11-16"
 repo:
@@ -249,4 +249,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 27 are checked with a SAST tool'
 ---
-{"id":485344714,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAFUKm84c7cXK","tag_name":"5.24.1","target_commitish":"master","name":"5.24.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-16T17:18:06Z","updated_at":"2026-12-16T19:32:39Z","published_at":"2026-12-16T19:27:53Z","assets":[{"id":892077116,"node_id":"RA_kwDOAFUKm841LAQ8","name":"sdkman-cli-5.24.1.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":28087,"digest":"sha256:4f81e288a7fa11708546253a8f551a4612b4444816360e7494831b7d370ac18c","download_count":173209,"created_at":"2026-12-16T19:27:52Z","updated_at":"2026-12-16T19:27:52Z"}],"body":"## Changelog\n\n- b407366 test(release): cover version tie-break and zeros\n- ac04338 fix(promote): set up the announce before the edit\n- 08c876f fix(promote): never release a rollback\n- d7be9fc ci: pass reusable workflow secrets by name\n- 28abe29 ci(release): delete release.yml and release-binary.sh\n- faed369 feat(release): promote betas through cli-publish\n- 038b5b0 feat(release): make beta a manual workflow\n- 68c1a6b feat(release): add bash next-version script\n- e1fcb75 chore: remove Dependabot digest workflow\n- f12d1d9 docs(specs): move the release spec to the meta repo\n- 9577aae docs(specs): publish through a shared composite action\n- 5350348 docs(specs): check a typed promote version\n- 8341359 docs(specs): resolve release spec review findings\n- 32545dc docs(specs): release through state\n- e0da36c chore: make marc0der the code owner\n- f3f5d5f ci: remove fork PR triage fallback\n- 0ea0721 ci: notify on fork PRs via pull_request_target\n","reactions":{"total_count":1,"+1":0,"-1":0,"laugh":0,"hooray":1,"confused":0,"heart":0,"rocket":0,"eyes":0}}
+{"id":506796377,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAFUKm84eNRlZ","tag_name":"5.24.2","target_commitish":"master","name":"5.24.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-01T18:58:41Z","updated_at":"2027-01-01T19:49:27Z","published_at":"2027-01-01T18:58:46Z","assets":[{"id":985356599,"node_id":"RA_kwDOAFUKm846u1k3","name":"sdkman-cli-5.24.2.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":28585,"digest":"sha256:f13b8546756d5f88cac9ea0533e1dcb667bc5509c05e337c8fe2a8784dd7248c","download_count":4954,"created_at":"2027-01-01T18:58:45Z","updated_at":"2027-01-01T18:58:45Z"}],"body":"## Changelog\n\n- 17059e5 refactor(test): reuse version folder helper in specs\n- babd32c test(path): cover untouched entries in path rewrite\n- 5a2a531 test(home): cover path-like version with no target\n- 4918762 test(use): cover path-like version with no target\n- 349e91f test(default): cover sdk default without a version\n- 8cc9a49 test(env): cover comments and blank lines in env clear\n- fe39b7c fix(env): fail when sdkmanrc cannot be read\n- 71ab34b fix(use): rewrite path entry literally in sdk use\n- 7ca6bf4 feat(path): add literal path entry replacement helper\n- 4e7810c fix(home): reject path-like segments in sdk home\n- 2dd52a6 fix(default): reject path-like segments in sdk default\n- df0d6e0 fix(use): reject path-like candidates in sdk use\n- 654fde1 fix(use): reject path-like versions in sdk use\n- c1859da feat(env): add candidate and version check functions\n- 1b7bc53 fix(env): skip invalid sdkmanrc entries on clear\n- 4c6bc2c test(env): cover format failure in env install\n- 2da61c6 fix(env): pre-check sdkmanrc before env install\n- bd414a2 fix(env): check all sdkmanrc entries before use\n- 33f7ed0 test(env): cover path-like single sdkmanrc entries\n- 3e2bdac fix(env): reject invalid sdkmanrc entries on load\n- 01a58ca feat(env): add sdkmanrc entry check function\n- 97a4f43 feat(env): add path segment validation predicates\n- 0697000 test(env): cover plain, local and plus versions\n- baf65c0 test(env): add shell state and install helpers\n- 6446bf9 chore(deps): bump actions/download-artifact from 4 to 8 (#1592)\n- f639164 chore(deps): bump actions/upload-artifact from 4 to 7 (#1591)\n- d8d9332 test(release): date annotated tags by creation\n- 4802558 ci(release): pin cli-publish to v1.1\n- 817c30d ci(release): create annotated tags in the beta\n","reactions":{"total_count":1,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":1,"eyes":0}}
