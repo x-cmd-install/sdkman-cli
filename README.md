@@ -14,12 +14,12 @@ x install sdkman-cli
 
 ## Code insight
 
-Total: **4,597** lines of code across **87** files in the top 5 languages.
+Total: **5,224** lines of code across **92** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Groovy | 1,962 | 42 | 472 | 33 |
-| Sh | 1,412 | 457 | 338 | 27 |
+| Groovy | 2,511 | 43 | 631 | 38 |
+| Sh | 1,490 | 457 | 360 | 27 |
 | Gherkin | 1,214 | 15 | 204 | 25 |
 | Dockerfile | 7 | 1 | 3 | 1 |
 | Pan | 2 | 1 | 1 | 1 |
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `5.24.1` (2026-12-16)
-- **Last commit**: 2026-12-23
+- **Latest**: `5.24.2` (2027-01-01)
+- **Last commit**: 2027-01-01
 - **Assets in release**: 1
 
 ## Popularity
@@ -52,24 +52,28 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 261 · **Open PRs**: 20 · **Closed issues**: 920 · **Open issues**: 75 · **Commits**: 1748
+- **Releases**: 49 · **Merged PRs**: 261 · **Open PRs**: 21 · **Closed issues**: 920 · **Open issues**: 75 · **Commits**: 1772
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 7 | 0 | 3 | 0 | 22 |
-| last60d | 2026-11-02 | 2 | 7 | 0 | 4 | 0 | 22 |
-| 90d | 2026-10-03 | 4 | 8 | 0 | 13 | 2 | 24 |
-| last180d | 2026-07-05 | 5 | 13 | 0 | 26 | 2 | 30 |
-| 360d | 2026-01-06 | 13 | 42 | 0 | 42 | 2 | 77 |
-| last720d | 2025-01-11 | 15 | 44 | 1 | 72 | 5 | 92 |
+| 30d | 2026-12-03 | 3 | 7 | 1 | 3 | 0 | 46 |
+| last60d | 2026-11-03 | 3 | 7 | 1 | 3 | 0 | 46 |
+| 90d | 2026-10-04 | 5 | 8 | 1 | 13 | 2 | 48 |
+| last180d | 2026-07-06 | 6 | 13 | 1 | 26 | 2 | 54 |
+| 360d | 2026-01-07 | 14 | 42 | 1 | 42 | 2 | 101 |
+| last720d | 2025-01-12 | 16 | 44 | 2 | 72 | 5 | 116 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [sdkman-cli-5.24.1.zip](https://github.com/sdkman/sdkman-cli/releases/download/5.24.1/sdkman-cli-5.24.1.zip) | 27.4 KiB | `other` |
+| [sdkman-cli-5.24.2.zip](https://github.com/sdkman/sdkman-cli/releases/download/5.24.2/sdkman-cli-5.24.2.zip) | 27.9 KiB | `other` |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/sdkman-cli). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -80,4 +84,4 @@ Install metadata for sdkman-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:55:08Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:28:32Z._
